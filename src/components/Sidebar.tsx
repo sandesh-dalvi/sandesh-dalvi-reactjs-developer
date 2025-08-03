@@ -19,7 +19,7 @@ const Sidebar = ({
 }: SidebarProps) => {
   const themeContext = useTheme();
   if (!themeContext) return null;
-  const { theme, setTheme } = themeContext;
+  const { theme } = themeContext;
 
   const classes = getThemeClasses(theme);
 

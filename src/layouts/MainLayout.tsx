@@ -6,7 +6,7 @@ import { getThemeClasses } from "../utils/ThemeClasses";
 const MainLayout = () => {
   const themeContext = useTheme();
   if (!themeContext) return null;
-  const { theme, setTheme } = themeContext;
+  const { theme } = themeContext;
 
   const classes = getThemeClasses(theme);
   return (
